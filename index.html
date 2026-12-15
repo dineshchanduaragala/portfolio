@@ -1,456 +1,306 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dinesh Portfolio</title>
-
-<link rel="stylesheet" href="style.css">
-
-<link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Dinesh — Java Full Stack Developer portfolio showcasing skills, education, projects, and contact details." />
+  <title>Dinesh | Java Full Stack Developer Portfolio</title>
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%236c2bd9'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-size='56' font-weight='bold' fill='white'>D</text></svg>" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 
 <body>
-
-<!--================ NAVBAR ================-->
-
-<header>
-
-<nav>
-
-<h2>Dinesh.</h2>
-
-<ul>
-
-<li><a href="#home">Home</a></li>
-
-<li><a href="#about">About</a></li>
-
-<li><a href="#education">Education</a></li>
-
-<li><a href="#skills">Skills</a></li>
-
-<li><a href="#services">Services</a></li>
-
-<li><a href="#projects">Projects</a></li>
-
-<li><a href="#experience">Experience</a></li>
-
-<li><a href="#contact">Contact</a></li>
-
-</ul>
-
-</nav>
-
-</header>
-
-<!--================ HERO =================-->
-
-<section class="hero" id="home">
-
-<div class="hero-text">
-
-<h1>Hello, I'm <span>Dinesh</span></h1>
-
-<h3>Java Full Stack Developer</h3>
-
-<p>
-
-Passionate Computer Science student skilled in HTML, CSS,
-JavaScript, React, Java, Spring Boot and MySQL.
-
-</p>
-
-<a href="#contact" class="btn">Hire Me</a>
-
-<a href="resume.pdf" class="btn">Download Resume</a>
-
-</div>
-
-<div class="hero-image">
-
-<img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43f?w=500">
-
-</div>
-
-</section>
-
-<!--================ ABOUT =================-->
-
-<section id="about">
-
-<h2>About Me</h2>
-
-<p>
-
-I am a passionate Full Stack Developer currently pursuing
-B.Tech in Computer Science Engineering. I enjoy creating
-responsive websites and web applications using modern
-technologies.
-
-</p>
-
-</section>
-
-<!--================ EDUCATION =================-->
-
-<section id="education">
-
-<h2>Education</h2>
-
-<div class="card">
-
-<h3>B.Tech - Computer Science Engineering</h3>
-
-<p>KL University</p>
-
-<p>2024 - 2028</p>
-
-<p>CGPA : 8.13</p>
-
-</div>
-
-</section>
-
-<!--================ SKILLS =================-->
-
-<section id="skills">
-
-<h2>Skills</h2>
-
-<div class="skills">
-
-<div class="card">
-
-<i class="fab fa-html5"></i>
-
-<h3>HTML</h3>
-
-</div>
-
-<div class="card">
-
-<i class="fab fa-css3-alt"></i>
-
-<h3>CSS</h3>
-
-</div>
-
-<div class="card">
-
-<i class="fab fa-js"></i>
-
-<h3>JavaScript</h3>
-
-</div>
-
-<div class="card">
-
-<i class="fab fa-react"></i>
-
-<h3>React</h3>
-
-</div>
-
-<div class="card">
-
-<i class="fab fa-java"></i>
-
-<h3>Java</h3>
-
-</div>
-
-<div class="card">
-
-<i class="fas fa-database"></i>
-
-<h3>MySQL</h3>
-
-</div>
-
-<div class="card">
-
-<i class="fas fa-leaf"></i>
-
-<h3>Spring Boot</h3>
-
-</div>
-
-<div class="card">
-
-<i class="fab fa-github"></i>
-
-<h3>GitHub</h3>
-
-</div>
-
-</div>
-
-</section>
-
-<!--================ SERVICES =================-->
-
-<section id="services">
-
-<h2>Services</h2>
-
-<div class="skills">
-
-<div class="card">
-
-<i class="fas fa-code"></i>
-
-<h3>Frontend Development</h3>
-
-<p>Responsive websites using HTML, CSS and JavaScript.</p>
-
-</div>
-
-<div class="card">
-
-<i class="fas fa-laptop-code"></i>
-
-<h3>React Development</h3>
-
-<p>Modern React applications with responsive UI.</p>
-
-</div>
-
-<div class="card">
-
-<i class="fas fa-server"></i>
-
-<h3>Backend Development</h3>
-
-<p>REST APIs using Spring Boot and MySQL.</p>
-
-</div>
-
-</div>
-
-</section>
-
-<!--================ PROJECTS =================-->
-
-<section id="projects">
-
-<h2>Projects</h2>
-
-<div class="projects">
-
-<div class="project">
-
-<img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=600">
-
-<h3>TravelNest</h3>
-
-<p>
-
-Tourism and Homestay Booking Platform using React,
-Spring Boot and MySQL.
-
-</p>
-
-</div>
-
-<div class="project">
-
-<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600">
-
-<h3>Mental Health Platform</h3>
-
-<p>
-
-Student Mental Health Support System with Admin,
-Counselor and Student Modules.
-
-</p>
-
-</div>
-
-<div class="project">
-
-<img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=600">
-
-<h3>Portfolio Website</h3>
-
-<p>
-
-Responsive Portfolio built using HTML and CSS.
-
-</p>
-
-</div>
-
-</div>
-
-</section>
-
-<!--================ EXPERIENCE =================-->
-
-<section id="experience">
-
-<h2>Experience</h2>
-
-<div class="card">
-
-<h3>Java Full Stack Internship</h3>
-
-<p>
-
-Worked on HTML, CSS, JavaScript, React,
-Java, Spring Boot and MySQL.
-
-</p>
-
-</div>
-
-</section>
-
-<!--================ ACHIEVEMENTS =================-->
-
-<section id="achievements">
-
-<h2>Achievements</h2>
-
-<div class="skills">
-
-<div class="card">
-
-<h3>GitHub Copilot</h3>
-
-<p>Certified Professional</p>
-
-</div>
-
-<div class="card">
-
-<h3>Java Internship</h3>
-
-<p>Successfully Completed</p>
-
-</div>
-
-<div class="card">
-
-<h3>Projects</h3>
-
-<p>Developed Multiple Full Stack Applications</p>
-
-</div>
-
-</div>
-
-</section>
-
-<!--================ STATS =================-->
-
-<section id="stats">
-
-<h2>My Statistics</h2>
-
-<div class="skills">
-
-<div class="card">
-
-<h1>10+</h1>
-
-<p>Projects</p>
-
-</div>
-
-<div class="card">
-
-<h1>5+</h1>
-
-<p>Certificates</p>
-
-</div>
-
-<div class="card">
-
-<h1>2+</h1>
-
-<p>Internships</p>
-
-</div>
-
-<div class="card">
-
-<h1>300+</h1>
-
-<p>Coding Problems</p>
-
-</div>
-
-</div>
-
-</section>
-
-<!--================ CONTACT =================-->
-
-<section id="contact">
-
-<h2>Contact Me</h2>
-
-<form>
-
-<input type="text" placeholder="Your Name" required>
-
-<input type="email" placeholder="Your Email" required>
-
-<input type="text" placeholder="Subject">
-
-<textarea rows="6" placeholder="Message"></textarea>
-
-<button class="btn">Send Message</button>
-
-</form>
-
-<br>
-
-<p>Email : dinesh@example.com</p>
-
-<p>Phone : +91 9876543210</p>
-
-<div class="social">
-
-<a href="#"><i class="fab fa-linkedin"></i></a>
-
-<a href="#"><i class="fab fa-github"></i></a>
-
-<a href="#"><i class="fab fa-instagram"></i></a>
-
-<a href="#"><i class="fab fa-twitter"></i></a>
-
-</div>
-
-</section>
-
-<!--================ FOOTER =================-->
-
-<footer>
-
-<h3>Dinesh Portfolio</h3>
-
-<p>Java Full Stack Developer</p>
-
-<p>Made with ❤️ using HTML & CSS</p>
-
-<p>© 2026 All Rights Reserved.</p>
-
-</footer>
-
-<!--================ SCROLL TOP =================-->
-
-<a href="#home" class="top-btn">
-
-<i class="fas fa-arrow-up"></i>
-
-</a>
-
+  <header>
+    <nav>
+      <a href="#home" class="brand">Dinesh.</a>
+
+      <button type="button" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false"
+        aria-controls="nav-menu">
+        <i class="fas fa-bars"></i>
+      </button>
+
+      <ul id="nav-menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <h1>Hello, I'm <span>Dinesh</span></h1>
+        <h3>Java Full Stack Developer</h3>
+        <p>
+          Passionate Computer Science student skilled in HTML, CSS, JavaScript,
+          React, Java, Spring Boot, and MySQL.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#contact" class="btn">Hire Me</a>
+          <a href="#projects" class="btn btn-outline">View Projects</a>
+          <button type="button" class="btn btn-outline" id="resume-btn">
+            Print / Save Resume
+          </button>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img src="assets/profile.jpg" alt="Portrait of Dinesh" />
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I am a passionate Full Stack Developer currently pursuing B.Tech in
+        Computer Science Engineering. I enjoy creating responsive websites and
+        web applications using modern frontend and backend technologies.
+      </p>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="card single-card">
+        <h3>B.Tech - Computer Science Engineering</h3>
+        <p>KL University</p>
+        <p>2024 – 2028 · CGPA: 9.54</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="grid-4">
+        <div class="card">
+          <i class="fab fa-html5" aria-hidden="true"></i>
+          <h3>HTML</h3>
+        </div>
+        <div class="card">
+          <i class="fab fa-css3-alt" aria-hidden="true"></i>
+          <h3>CSS</h3>
+        </div>
+        <div class="card">
+          <i class="fab fa-js" aria-hidden="true"></i>
+          <h3>JavaScript</h3>
+        </div>
+        <div class="card">
+          <i class="fab fa-react" aria-hidden="true"></i>
+          <h3>React</h3>
+        </div>
+        <div class="card">
+          <i class="fab fa-java" aria-hidden="true"></i>
+          <h3>Java</h3>
+        </div>
+        <div class="card">
+          <i class="fas fa-database" aria-hidden="true"></i>
+          <h3>MySQL</h3>
+        </div>
+        <div class="card">
+          <i class="fas fa-leaf" aria-hidden="true"></i>
+          <h3>Spring Boot</h3>
+        </div>
+        <div class="card">
+          <i class="fab fa-github" aria-hidden="true"></i>
+          <h3>GitHub</h3>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <h2>Services</h2>
+      <div class="grid-3">
+        <div class="card">
+          <i class="fas fa-code" aria-hidden="true"></i>
+          <h3>Frontend Development</h3>
+          <p>Responsive websites using HTML, CSS, and JavaScript.</p>
+        </div>
+
+        <div class="card">
+          <i class="fas fa-laptop-code" aria-hidden="true"></i>
+          <h3>React Development</h3>
+          <p>Modern React applications with clean, responsive UI.</p>
+        </div>
+
+        <div class="card">
+          <i class="fas fa-server" aria-hidden="true"></i>
+          <h3>Backend Development</h3>
+          <p>REST APIs using Spring Boot, Node.js, and databases.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid-3">
+        <article class="project">
+          <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=600"
+            alt="TravelNest homestay booking platform preview" loading="lazy" />
+          <div class="project-body">
+            <h3>TravelNest</h3>
+            <p>
+              Tourism and Homestay Booking Platform built using React, Spring
+              Boot, and MySQL.
+            </p>
+            <div class="tech-tags">
+              <span>React</span>
+              <span>Spring Boot</span>
+              <span>MySQL</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600"
+            alt="Student mental health support platform preview" loading="lazy" />
+          <div class="project-body">
+            <h3>Mental Health Platform</h3>
+            <p>
+              Student Mental Health Support System with Admin, Counselor, and
+              Student modules.
+            </p>
+            <div class="tech-tags">
+              <span>Java</span>
+              <span>Spring Boot</span>
+              <span>React</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=600"
+            alt="Full stack internship web projects preview" loading="lazy" />
+          <div class="project-body">
+            <h3>Full Stack &amp; Web Apps</h3>
+            <p>
+              Collection of web apps including Link Shortener, Weather Forecast
+              App, and Online Code Editor.
+            </p>
+            <div class="tech-tags">
+              <span>React</span>
+              <span>Node.js</span>
+              <span>MongoDB</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/dineshchanduaragala" target="_blank" rel="noreferrer">
+                <i class="fab fa-github" aria-hidden="true"></i> View on GitHub
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="card single-card">
+        <h3>Java Full Stack Internship</h3>
+        <p>
+          Worked on HTML, CSS, JavaScript, React, Java, Spring Boot, and MySQL
+          to build full-stack web applications.
+        </p>
+      </div>
+    </section>
+
+    <section id="achievements">
+      <h2>Achievements</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>GitHub Copilot</h3>
+          <p>Certified Professional</p>
+        </div>
+
+        <div class="card">
+          <h3>Java Internship</h3>
+          <p>Successfully Completed</p>
+        </div>
+
+        <div class="card">
+          <h3>Projects</h3>
+          <p>Developed Multiple Full Stack Applications</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="stats">
+      <h2>My Statistics</h2>
+      <div class="grid-4">
+        <div class="card">
+          <span class="stat-number">10+</span>
+          <p>Projects</p>
+        </div>
+
+        <div class="card">
+          <span class="stat-number">5+</span>
+          <p>Certificates</p>
+        </div>
+
+        <div class="card">
+          <span class="stat-number">2+</span>
+          <p>Internships</p>
+        </div>
+
+        <div class="card">
+          <span class="stat-number">300+</span>
+          <p>Coding Problems</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+
+      <form id="contact-form" novalidate>
+        <input type="text" id="contact-name" name="name" placeholder="Your Name" aria-label="Your Name" required />
+        <input type="email" id="contact-email" name="email" placeholder="Your Email" aria-label="Your Email" required />
+        <input type="text" id="contact-subject" name="subject" placeholder="Subject" aria-label="Subject" />
+        <textarea id="contact-message" name="message" rows="5" placeholder="Message" aria-label="Message"
+          required></textarea>
+
+        <button type="submit" class="btn">Send Message</button>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
+
+      <div class="contact-info">
+        <p>
+          Email :
+          <a href="mailto:dinesh@example.com">dinesh@example.com</a>
+        </p>
+        <p>Phone : +91 6302556354</p>
+      </div>
+
+      <div class="social">
+        <a href="https://github.com/dineshchanduaragala" target="_blank" rel="noreferrer" aria-label="GitHub Profile">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com" target="_blank" rel="noreferrer" aria-label="LinkedIn Profile">
+          <i class="fab fa-linkedin"></i>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <h3>Dinesh Portfolio</h3>
+    <p>Java Full Stack Developer</p>
+    <p>© 2026 All Rights Reserved.</p>
+  </footer>
+
+  <a href="#home" class="top-btn" id="top-btn" aria-label="Scroll back to top">
+    <i class="fas fa-arrow-up"></i>
+  </a>
+
+  <script src="script.js"></script>
 </body>
 
 </html>
